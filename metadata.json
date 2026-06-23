@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Slingshot",
+  "description": "A premium webcam-controlled bubble shooter game with hand tracking. Pinch and pull to launch bubbles, match colors, rack up combos, and climb the leaderboard!",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
